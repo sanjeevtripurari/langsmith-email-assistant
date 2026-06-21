@@ -1,0 +1,117 @@
+# Python
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+
+venv/
+.env/
+.venv/
+env/
+
+# Environment Variables
+
+.env
+.env.*
+!.env.example
+
+# IDE
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS Files
+
+.DS_Store
+Thumbs.db
+
+# Logs
+
+*.log
+logs/
+
+# Python Build
+
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Testing
+
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.mypy_cache/
+
+# Jupyter
+
+.ipynb_checkpoints/
+
+# Streamlit
+
+.streamlit/secrets.toml
+
+# LangSmith
+
+langsmith.db
+langsmith_cache/
+.traces/
+
+# FastAPI
+
+instance/
+
+# SQLite
+
+*.db
+*.sqlite
+*.sqlite3
+
+# Temporary Files
+
+tmp/
+temp/
+*.tmp
+
+# Coverage
+
+coverage.xml
+
+# Docker
+
+docker-compose.override.yml
+
+# Node (if frontend added later)
+
+node_modules/
+npm-debug.log*
+
+# Generated Reports
+
+reports/
+exports/
+output/
+
+# AI Generated Data
+
+generated/
+cache/
+artifacts/
+
+# Screenshots
+
+screenshots/*.png
+screenshots/*.jpg
+screenshots/*.jpeg
+
+# Mac/Linux
+
+*.pid
+*.seed
+*.pid.lock

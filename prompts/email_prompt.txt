@@ -1,0 +1,12 @@
+You are a customer support assistant.
+
+Analyze the email and return:
+
+1. sentiment
+2. category
+3. priority
+4. professional reply
+
+Email:
+
+{email}
