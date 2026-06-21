@@ -139,7 +139,7 @@ John
 Clone the repository:
 
 ```bash
-git clone https://github.com/yourusername/langsmith-email-assistant.git
+git clone https://github.com/sanjeevtripurari/langsmith-email-assistant.git
 
 cd langsmith-email-assistant
 ```
